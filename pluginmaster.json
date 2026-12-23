@@ -1,0 +1,31 @@
+[
+{
+    "Author":  "DDnoTT",
+    "Name":  "QINianのpower",
+    "InternalName":  "QINianPower",
+    "Description":  "可调整 FFXIV 的相机视距上限/下限、视场角上限/下限、垂直角上限/下限，并可开关相机碰撞穿透。通过插件窗口实时调节，修改会自动保存。仅作为本地/自定义插件使用；修改相机参数不属于 Dalamud 官方插件库允许的发布范围，使用风险自担。",
+    "ApplicableVersion":  "any",
+    "DalamudApiLevel":  15,
+    "TestingDalamudApiLevel":  15,
+    "Tags":  [
+                 "camera",
+                 "utility"
+             ],
+    "CategoryTags":  [
+                         "utility"
+                     ],
+    "LoadRequiredState":  0,
+    "LoadSync":  false,
+    "CanUnloadAsync":  true,
+    "LoadPriority":  0,
+    "IsTestingExclusive":  false,
+    "Punchline":  "视距、视场角、垂直视角与相机穿透调整",
+    "RepoUrl":  "https://github.com/DDnoTT/QINianPowerRepo",
+    "AcceptsFeedback":  false,
+    "DownloadLinkInstall":  "https://github.com/DDnoTT/QINianPowerRepo/releases/download/v1.0.0.0/QINianPower-v1.0.0.0.zip",
+    "AssemblyVersion":  "1.0.0.0",
+    "DownloadLinkUpdate":  "https://github.com/DDnoTT/QINianPowerRepo/releases/download/v1.0.0.0/QINianPower-v1.0.0.0.zip",
+    "DownloadCount":  0,
+    "Changelog":  "v1.0.0.0：首个版本，可调最小/最大视距、最小/最大视场角、最小/最大垂直角，以及相机穿透碰撞开关。"
+}
+]
